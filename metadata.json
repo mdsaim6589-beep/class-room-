@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Oakridge Hall",
+  "description": "An interactive classroom environment featuring Mr. Joj Sir, Mr. Thiory, and 24 students seated across 12 benches whose behavior shifts with who leads the room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
